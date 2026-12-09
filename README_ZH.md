@@ -1,0 +1,43 @@
+# PHP 数据访问适配器
+
+这是一个无第三方依赖的 PHP 数据访问适配器，支持树模型和表模型的 REST 查询，并提供连接、预处理语句、结果行映射和结构化错误处理。
+
+## 环境要求
+
+- PHP 8.1 或更高版本
+- 启用 JSON 扩展
+
+## 安装
+
+```sh
+composer require iotdbeco/iotdb-php-pdo
+```
+
+## 使用
+
+```php
+use IoTDB\PdoStyle\Connection;
+use IoTDB\PdoStyle\Model;
+
+$connection = new Connection(
+    baseUrl: getenv('IOTDB_REST_URL'),
+    username: getenv('IOTDB_USERNAME'),
+    password: getenv('IOTDB_PASSWORD'),
+    model: Model::TABLE,
+    database: 'metrics',
+);
+
+$statement = $connection->prepare('SELECT site, value FROM readings WHERE site = :site');
+$statement->execute(['site' => 'north']);
+$rows = $statement->fetchAll();
+```
+
+树模型使用 `Model::TREE`，表模型使用 `Model::TABLE`。预处理参数支持位置占位符、命名占位符、标量值和 `NULL`。请通过环境变量或密钥管理服务提供凭据。
+
+## 测试
+
+```sh
+composer test
+```
+
+测试使用模拟传输层，不需要连接在线服务。

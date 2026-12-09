@@ -1,0 +1,9 @@
+{
+  "name": "iotdbeco/iotdb-php-pdo",
+  "description": "PDO-style REST adapter for IoTDB Tree and Table models",
+  "type": "library",
+  "license": "Apache-2.0",
+  "require": { "php": ">=8.1" },
+  "autoload": { "psr-4": { "IoTDB\\PdoStyle\\": "src/" } },
+  "scripts": { "test": "php tests/run.php" }
+}
