@@ -1,3 +1,5 @@
+> **已归档。** 由 [`iotdb-php-client`](https://github.com/iotdb-ecosystem/iotdb-php-client) 取代，后者是持续维护的 PHP 客户端。
+
 # PHP 数据访问适配器
 
 这是一个无第三方依赖的 PHP 数据访问适配器，支持树模型和表模型的 REST 查询，并提供连接、预处理语句、结果行映射和结构化错误处理。

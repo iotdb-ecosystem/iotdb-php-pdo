@@ -1,3 +1,5 @@
+> **Archived.** Superseded by [`iotdb-php-client`](https://github.com/iotdb-ecosystem/iotdb-php-client), the maintained PHP client for Apache IoTDB.
+
 # PHP Data Access Adapter
 
 A dependency-free PHP adapter for Tree and Table REST queries. It provides a familiar connection and prepared-statement interface, model-aware request routing, row mapping, and structured errors.
