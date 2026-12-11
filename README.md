@@ -43,7 +43,3 @@ composer test
 ```
 
 The tests use a fake transport and do not require a running server.
-
-## Provenance
-
-This project is the Apache IoTDB counterpart of [`bearlord/pdo_taos`](https://github.com/bearlord/pdo_taos), a TDengine connector integration. Upstream is licensed under Apache-2.0; any upstream code adapted for IoTDB remains under that license. Attribution is recorded in [NOTICE](NOTICE).
